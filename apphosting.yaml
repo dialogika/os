@@ -1,0 +1,29 @@
+runConfig:
+  minInstances: 0
+  maxInstances: 4
+  concurrency: 60
+env:
+  - variable: NEXT_PUBLIC_FIREBASE_API_KEY
+    secret: os-firebase-web-api-key
+    availability: [BUILD, RUNTIME]
+  - variable: NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+    value: dialogika-co.firebaseapp.com
+    availability: [BUILD, RUNTIME]
+  - variable: NEXT_PUBLIC_FIREBASE_PROJECT_ID
+    value: dialogika-co
+    availability: [BUILD, RUNTIME]
+  - variable: NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+    secret: os-firebase-web-storage-bucket
+    availability: [BUILD, RUNTIME]
+  - variable: NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+    secret: os-firebase-web-sender-id
+    availability: [BUILD, RUNTIME]
+  - variable: NEXT_PUBLIC_FIREBASE_APP_ID
+    secret: os-firebase-web-app-id
+    availability: [BUILD, RUNTIME]
+  - variable: FIREBASE_ADMIN_PROJECT_ID
+    value: dialogika-co
+    availability: [RUNTIME]
+  - variable: OWNER_EMAILS
+    secret: os-owner-emails
+    availability: [RUNTIME]

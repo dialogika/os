@@ -1,0 +1,12 @@
+// Insert inside match /databases/{database}/documents in the existing ruleset.
+// Phase 1 uses authenticated server routes. Admin SDK access uses IAM.
+// Audit records, notifications, presence and settings are never browser-writable.
+match /os_presence/{id} { allow read, write: if false; }
+match /os_tasks/{path=**} { allow read, write: if false; }
+match /os_channels/{path=**} { allow read, write: if false; }
+match /os_messages/{id} { allow read, write: if false; }
+match /os_ai_threads/{path=**} { allow read, write: if false; }
+match /os_notifications/{id} { allow read, write: if false; }
+match /os_mentor_notifications/{id} { allow read, write: if false; }
+match /os_audit_logs/{id} { allow read, write: if false; }
+match /os_settings/{id} { allow read, write: if false; }
